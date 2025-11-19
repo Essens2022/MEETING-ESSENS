@@ -1,0 +1,9 @@
+{
+  "name": "MEETING ESSENS INTERNATIONAL",
+  "description": "O platformă modernă de videoconferințe bazată pe LiveKit.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
